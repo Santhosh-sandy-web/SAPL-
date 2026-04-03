@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rose & Crumb Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Rose & Crumb</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Visit us</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-bg" role="img" aria-label="Fresh bread and pastries on a wooden table"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">Artisan bakery · Est. 2018</p>
+      <h1 id="hero-heading" class="hero-title">Rose & Crumb</h1>
+      <p class="hero-tagline">Oven-fresh joy, baked daily with butter, love, and a pinch of magic.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="menu.html">Full menu</a>
+        <a class="btn btn-ghost" href="#best-sellers">Best sellers</a>
+        <a class="btn btn-ghost" href="#offers">Today’s deals</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="best-sellers" class="section best-sellers">
+    <div class="container">
+      <header class="section-head">
+        <h2>Best sellers</h2>
+        <p class="section-sub">The treats our neighbors order again and again. Click a card to see more photos.</p>
+      </header>
+      <ul class="product-grid">
+        <li>
+          <a class="product-card product-card--link" href="product.html#sourdough">
+            <div class="product-image" style="--img: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80')"></div>
+            <h3>Sourdough loaf</h3>
+            <p class="product-note">Slow-fermented, crackly crust</p>
+            <span class="price">$8.50</span>
+          </a>
+        </li>
+        <li>
+          <a class="product-card product-card--link" href="product.html#butter-croissants">
+            <div class="product-image" style="--img: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80')"></div>
+            <h3>Butter croissants</h3>
+            <p class="product-note">Flaky layers, European butter</p>
+            <span class="price">$4.25 <small>ea.</small></span>
+          </a>
+        </li>
+        <li>
+          <a class="product-card product-card--link" href="product.html#chocolate-layer-cake">
+            <div class="product-image" style="--img: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80')"></div>
+            <h3>Chocolate layer cake</h3>
+            <p class="product-note">Slices & whole cakes</p>
+            <span class="price">$7 / slice</span>
+          </a>
+        </li>
+        <li>
+          <a class="product-card product-card--link featured-badge" href="product.html#cinnamon-morning-buns">
+            <div class="product-image" style="--img: url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600&q=80')"></div>
+            <h3>Cinnamon morning buns</h3>
+            <p class="product-note">Weekend special — sells out fast</p>
+            <span class="price">$5.50</span>
+          </a>
+        </li>
+      </ul>
+      <p class="section-cta"><a class="section-cta__link" href="menu.html">Browse the full menu →</a></p>
+    </div>
+  </section>
+
+  <section id="offers" class="section offers">
+    <div class="container">
+      <header class="section-head section-head--light">
+        <h2>Offers & discounts</h2>
+        <p class="section-sub">Save a little sweetness this week.</p>
+      </header>
+      <div class="offers-grid">
+        <article class="offer-card">
+          <span class="offer-tag">Today only</span>
+          <h3>Buy 2 croissants, get 1 free</h3>
+          <p>Valid in-store before 11 a.m. Mention this offer at the counter.</p>
+        </article>
+        <article class="offer-card">
+          <span class="offer-tag">This week</span>
+          <h3>15% off whole cakes</h3>
+          <p>Pre-orders for birthdays & celebrations. Use code <strong>SWEET15</strong> online.</p>
+        </article>
+        <article class="offer-card offer-card--accent">
+          <span class="offer-tag">Loyalty</span>
+          <h3>Every 6th coffee free</h3>
+          <p>Stamp card at the register — no app required.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="logo logo--footer">Rose & Crumb</a>
+        <p class="footer-hours">Open Tue–Sun · 7a–6p</p>
+        <p class="footer-nav-mini">
+          <a href="menu.html">Menu</a>
+          <span aria-hidden="true"> · </span>
+          <a href="index.html#offers">Offers</a>
+        </p>
+      </div>
+      <p class="footer-address">128 Baker Lane, your city</p>
+    </div>
+  </footer>
+</body>
+</html>
