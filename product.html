@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product · Rose & Crumb Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-product">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Rose & Crumb</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="index.html#contact">Visit us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="product-page-root" class="product-page-main">
+    <div class="container product-page-inner">
+      <div id="product-found" class="product-detail" hidden>
+        <a class="back-link" href="menu.html">← Back to menu</a>
+        <p id="product-category" class="product-detail__category"></p>
+        <h1 id="product-title" class="product-detail__title"></h1>
+        <p id="product-price" class="product-detail__price"></p>
+        <p id="product-description" class="product-detail__description"></p>
+
+        <div class="product-gallery" aria-label="Product photos">
+          <div class="product-gallery__viewport">
+            <button type="button" id="gallery-prev" class="gallery-nav gallery-nav--prev" aria-label="Previous photo">‹</button>
+            <div class="product-gallery__frame">
+              <img id="product-gallery-main-img" src="" alt="" width="900" height="600" class="product-gallery__img" />
+            </div>
+            <button type="button" id="gallery-next" class="gallery-nav gallery-nav--next" aria-label="Next photo">›</button>
+          </div>
+          <div id="gallery-dots" class="gallery-dots" role="tablist" aria-label="Choose photo"></div>
+        </div>
+      </div>
+
+      <div id="product-missing" class="product-missing" hidden>
+        <h1 class="product-missing__title">We couldn’t find that treat</h1>
+        <p class="product-missing__text">The product may have been removed or the link is incorrect.</p>
+        <a class="btn btn-primary product-missing__btn" href="menu.html">Browse full menu</a>
+        <a class="product-missing__home" href="index.html">Return home</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="logo logo--footer">Rose & Crumb</a>
+        <p class="footer-hours">Open Tue–Sun · 7a–6p</p>
+      </div>
+      <p class="footer-address">128 Baker Lane, your city</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
